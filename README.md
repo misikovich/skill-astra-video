@@ -12,3 +12,7 @@ git clone https://github.com/misikovich/skill-astra-video ~/.claude/skills/astra
 ```
 
 Needs `codex` (logged in), `ffmpeg` and Python 3.
+
+## License
+
+[MIT](LICENSE)
